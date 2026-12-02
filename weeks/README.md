@@ -1,5 +1,7 @@
 # The weeks, in order
 
+Before week 1, read [`../CHEATSHEET.md`](../CHEATSHEET.md): the 15 ideas and the bugs that come back most often, one block per week.
+
 One folder per week. **Open the week's `README.md` and follow it**: it holds the full lesson for the days of the week,
 the order of work, and every command. Nothing outside the week folder is required to do the labs.
 

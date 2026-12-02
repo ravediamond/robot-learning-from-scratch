@@ -13,10 +13,11 @@ No GPU needed. Everything runs on a Mac (CPU or MPS) in under 5 minutes.
 
 ## Start here
 
-1. Do the setup below (once).
-2. Open **[`weeks/w1-pytorch-basics/README.md`](weeks/w1-pytorch-basics/README.md)**. It is the full lesson for week 1 and tells you
+1. Read **[`CHEATSHEET.md`](CHEATSHEET.md)** (25 min): the ideas and bugs that come back most often across the labs, on four pages. Keep it open at the desk.
+2. Do the setup below (once).
+3. Open **[`weeks/w1-pytorch-basics/README.md`](weeks/w1-pytorch-basics/README.md)**. It is the full lesson for week 1 and tells you
    what to open, in which order, every day. You need nothing outside that folder.
-3. Each following week works the same way: one folder, one `README.md` that holds everything for the week.
+4. Each following week works the same way: one folder, one `README.md` that holds everything for the week.
    The list of weeks, in order: [`weeks/README.md`](weeks/README.md).
 
 Everything else in this repo (`knowledge/`, `reference/`, `reading/`, `drills/`, `flagship/`) is optional depth or a
